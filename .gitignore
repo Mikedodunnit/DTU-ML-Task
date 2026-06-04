@@ -1,0 +1,8 @@
+.DS_Store
+.ENV
+__pycache__/
+corpus/
+submission/
+submission 2/
+submission.zip
+report/judge_cache.json

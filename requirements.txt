@@ -1,0 +1,9 @@
+feedparser
+pymupdf
+tiktoken
+sentence-transformers
+faiss-cpu
+rank-bm25
+numpy
+openai
+urllib3<2

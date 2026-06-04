@@ -1,0 +1,617 @@
+{
+  "means": {
+    "accuracy": 3.1333333333333333,
+    "faithfulness": 2.966666666666667,
+    "citation_precision": 0.42369047619047606,
+    "citation_recall": 0.9666666666666667,
+    "citation_f1": 0.5408994708994709
+  },
+  "per_question": [
+    {
+      "id": "q01",
+      "question": "In the Mem0 paper, what name is given to the memory-architecture variant that augments the vector store with an entity-relation graph, and what specific advantage does the paper attribute to that variant?",
+      "proxy_reference_id": "2404.02039",
+      "reference_answer": "Game environments provide rich, controllable settings that stimulate many aspects of real-world complexity. As such, game agents offer a valuable testbed for exploring capabilities relevant to Artificial General Intelligence. Recently, the emergence of Large Language Models (LLMs) provides new opportunities to endow these agents with generalizable reasoning, memory, and adaptability in complex game environments. This survey offers an up-to-date review of LLM-based game agents (LLMGAs) through a unified reference architecture. At the single-agent level, we synthesize existing studies around three core components: memory, reasoning, and perception-action interfaces, which jointly characterize how language enables agents to perceive, think, and act. At the multi-agent level, we outline how communication protocols and organizational models support coordination, role differentiation, and large-scale social behaviors. To contextualize these designs, we introduce a challenge-centered taxonomy linking six major game genres to their dominant agent requirements, from low-latency control in action games to open-ended goal formation in sandbox worlds. A curated list of related papers is available at https://github.com/git-disl/awesome-LLM-game-agent-papers",
+      "accuracy": 5,
+      "faithfulness": 5,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2404.02039"
+      ],
+      "gold_cited_ids": [
+        "2404.02039"
+      ]
+    },
+    {
+      "id": "q02",
+      "question": "The τ-bench paper introduces a reliability metric beyond simple pass-rate. What is it called, and what does it measure?",
+      "proxy_reference_id": "2404.01602",
+      "reference_answer": "Large language models (LLMs) have exhibited memorable strategic behaviors in social deductive games. However, the significance of opinion leadership exhibited by LLM-based agents has been largely overlooked, which is crucial for practical applications in multi-agent and human-AI interaction settings. Opinion leaders are individuals who have a noticeable impact on the beliefs and behaviors of others within a social group. In this work, we employ the Werewolf game as a simulation platform to assess the opinion leadership of LLMs. The game includes the role of the Sheriff, tasked with summarizing arguments and recommending decision options, and therefore serves as a credible proxy for an opinion leader. We develop a framework integrating the Sheriff role and devise two novel metrics based on the critical characteristics of opinion leaders. The first metric measures the reliability of the opinion leader, and the second assesses the influence of the opinion leader on other players' decisions. We conduct extensive experiments to evaluate LLMs of different scales. In addition, we collect a Werewolf question-answering dataset (WWQA) to assess and enhance LLM's grasp of the game rules, and we also incorporate human participants for further analysis. The results suggest that the Werewolf game is a suitable test bed to evaluate the opinion leadership of LLMs, and few LLMs possess the capacity for opinion leadership.",
+      "accuracy": 2,
+      "faithfulness": 2,
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "citation_f1": 0.6666666666666666,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2404.01602",
+        "2403.09567"
+      ],
+      "gold_cited_ids": [
+        "2404.01602"
+      ]
+    },
+    {
+      "id": "q03",
+      "question": "The OSWorld benchmark paper exposes a set of executable computer-use tasks. Approximately how many task instances does the benchmark contain at release, and on which operating systems are they executed?",
+      "proxy_reference_id": "2403.16971",
+      "reference_answer": "LLM-based intelligent agents face significant deployment challenges, particularly related to resource management. Allowing unrestricted access to LLM or tool resources can lead to inefficient or even potentially harmful resource allocation and utilization for agents. Furthermore, the absence of proper scheduling and resource management mechanisms in current agent designs hinders concurrent processing and limits overall system efficiency. To address these challenges, this paper proposes the architecture of AIOS (LLM-based AI Agent Operating System) under the context of managing LLM-based agents. It introduces a novel architecture for serving LLM-based agents by isolating resources and LLM-specific services from agent applications into an AIOS kernel. This AIOS kernel provides fundamental services (e.g., scheduling, context management, memory management, storage management, access control) for runtime agents. To enhance usability, AIOS also includes an AIOS SDK, a comprehensive suite of APIs designed for utilizing functionalities provided by the AIOS kernel. Experimental results demonstrate that using AIOS can achieve up to 2.1x faster execution for serving agents built by various agent frameworks. The source code is available at https://github.com/agiresearch/AIOS.",
+      "accuracy": 3,
+      "faithfulness": 3,
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "citation_f1": 0.6666666666666666,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2403.16971",
+        "2407.18901"
+      ],
+      "gold_cited_ids": [
+        "2403.16971"
+      ]
+    },
+    {
+      "id": "q04",
+      "question": "In the SWE-agent paper, what does 'ACI' stand for, and what design problem does it argue ACI solves?",
+      "proxy_reference_id": "2404.05427",
+      "reference_answer": "Researchers have made significant progress in automating the software development process in the past decades. Recent progress in Large Language Models (LLMs) has significantly impacted the development process, where developers can use LLM-based programming assistants to achieve automated coding. Nevertheless, software engineering involves the process of program improvement apart from coding, specifically to enable software maintenance (e.g. bug fixing) and software evolution (e.g. feature additions). In this paper, we propose an automated approach for solving GitHub issues to autonomously achieve program improvement. In our approach called AutoCodeRover, LLMs are combined with sophisticated code search capabilities, ultimately leading to a program modification or patch. In contrast to recent LLM agent approaches from AI researchers and practitioners, our outlook is more software engineering oriented. We work on a program representation (abstract syntax tree) as opposed to viewing a software project as a mere collection of files. Our code search exploits the program structure in the form of classes/methods to enhance LLM's understanding of the issue's root cause, and effectively retrieve a context via iterative search. The use of spectrum-based fault localization using tests, further sharpens the context, as long as a test-suite is available. Experiments on SWE-bench-lite (300 real-life GitHub issues) show increased efficacy in solving GitHub issues (19% on SWE-bench-lite), which is higher than the efficacy of the recently reported SWE-agent. In addition, AutoCodeRover achieved this efficacy with significantly lower cost (on average, $0.43 USD), compared to other baselines. We posit that our workflow enables autonomous software engineering, where, in future, auto-generated code from LLMs can be autonomously improved.",
+      "accuracy": 4,
+      "faithfulness": 4,
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "citation_f1": 0.6666666666666666,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2404.05427",
+        "2406.01304"
+      ],
+      "gold_cited_ids": [
+        "2404.05427"
+      ]
+    },
+    {
+      "id": "q05",
+      "question": "The Agent Interoperability Protocols survey compares four interoperability protocols by name. What are they?",
+      "proxy_reference_id": "2407.19438",
+      "reference_answer": "This paper analyses Conversational AI multi-agent interoperability frameworks and describes the novel architecture proposed by the Open Voice Interoperability initiative (Linux Foundation AI and DATA), also known briefly as OVON (Open Voice Network). The new approach is illustrated, along with the main components, delineating the key benefits and use cases for deploying standard multi-modal AI agency (or agentic AI) communications. Beginning with Universal APIs based on Natural Language, the framework establishes and enables interoperable interactions among diverse Conversational AI agents, including chatbots, voicebots, videobots, and human agents. Furthermore, a new Discovery specification framework is introduced, designed to efficiently look up agents providing specific services and to obtain accurate information about these services through a standard Manifest publication, accessible via an extended set of Natural Language-based APIs. The main purpose of this contribution is to significantly enhance the capabilities and scalability of AI interactions across various platforms. The novel architecture for interoperable Conversational AI assistants is designed to generalize, being replicable and accessible via open repositories.",
+      "accuracy": 1,
+      "faithfulness": 1,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2407.19438"
+      ],
+      "gold_cited_ids": [
+        "2407.19438"
+      ]
+    },
+    {
+      "id": "q06",
+      "question": "The Agentic RAG survey distinguishes several families of agentic-RAG patterns. List them as named in the paper.",
+      "proxy_reference_id": "",
+      "reference_answer": "The Agentic RAG survey distinguishes several families of agentic-RAG patterns. List them as named in the paper.",
+      "accuracy": 1,
+      "faithfulness": 1,
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "citation_f1": 0.0,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [],
+      "gold_cited_ids": []
+    },
+    {
+      "id": "q07",
+      "question": "In the AppWorld benchmark, roughly how many apps and how many tasks does the controllable world expose to the agent?",
+      "proxy_reference_id": "2407.18901",
+      "reference_answer": "Autonomous agents that address day-to-day digital tasks (e.g., ordering groceries for a household), must not only operate multiple apps (e.g., notes, messaging, shopping app) via APIs, but also generate rich code with complex control flow in an iterative manner based on their interaction with the environment. However, existing benchmarks for tool use are inadequate, as they only cover tasks that require a simple sequence of API calls. To remedy this gap, we built $\\textbf{AppWorld Engine}$, a high-quality execution environment (60K lines of code) of 9 day-to-day apps operable via 457 APIs and populated with realistic digital activities simulating the lives of ~100 fictitious users. We then created $\\textbf{AppWorld Benchmark}$ (40K lines of code), a suite of 750 natural, diverse, and challenging autonomous agent tasks requiring rich and interactive code generation. It supports robust programmatic evaluation with state-based unit tests, allowing for different ways of completing a task while also checking for unexpected changes, i.e., collateral damage. The state-of-the-art LLM, GPT-4o, solves only ~49% of our 'normal' tasks and ~30% of 'challenge' tasks, while other models solve at least 16% fewer. This highlights the benchmark's difficulty and AppWorld's potential to push the frontiers of interactive coding agents. The project website is available at https://appworld.dev/.",
+      "accuracy": 3,
+      "faithfulness": 3,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2407.18901"
+      ],
+      "gold_cited_ids": [
+        "2407.18901"
+      ]
+    },
+    {
+      "id": "q08",
+      "question": "The UI-TARS paper reports results on a standard computer-use benchmark. Which benchmark is it, and what is the reported overall success rate?",
+      "proxy_reference_id": "2403.11085",
+      "reference_answer": "Real-world multi-modal problems are rarely solved by a single machine learning model, and often require multi-step computational plans that involve stitching several models. Tool-augmented LLMs hold tremendous promise for automating the generation of such computational plans. However, the lack of standardized benchmarks for evaluating LLMs as planners for multi-step multi-modal tasks has prevented a systematic study of planner design decisions. Should LLMs generate a full plan in a single shot or step-by-step? Should they invoke tools directly with Python code or through structured data formats like JSON? Does feedback improve planning? To answer these questions and more, we introduce m&m's: a benchmark containing 4K+ multi-step multi-modal tasks involving 33 tools that include multi-modal models, (free) public APIs, and image processing modules. For each of these task queries, we provide automatically generated plans using this realistic toolset. We further provide a high-quality subset of 1,565 task plans that are human-verified and correctly executable. With m&m's, we evaluate 10 popular LLMs with 2 planning strategies (multi-step vs. step-by-step planning), 2 plan formats (JSON vs. code), and 3 types of feedback (parsing/verification/execution). Finally, we summarize takeaways from our extensive experiments. Our dataset and code are available on HuggingFace (https://huggingface.co/datasets/zixianma/mnms) and Github (https://github.com/RAIVNLab/mnms).",
+      "accuracy": 2,
+      "faithfulness": 2,
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "citation_f1": 0.6666666666666666,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2403.11085",
+        "2402.06664"
+      ],
+      "gold_cited_ids": [
+        "2403.11085"
+      ]
+    },
+    {
+      "id": "q09",
+      "question": "OpenHands proposes an event-driven architecture for general-purpose agents. What is the name of its core abstraction that unifies agent steps?",
+      "proxy_reference_id": "2406.20041",
+      "reference_answer": "Autonomous agents driven by Large Language Models (LLMs) offer enormous potential for automation. Early proof of this technology can be found in various demonstrations of agents solving complex tasks, interacting with external systems to augment their knowledge, and triggering actions. In particular, workflows involving multiple agents solving complex tasks in a collaborative fashion exemplify their capacity to operate in less strict and less well-defined environments. Thus, a multi-agent approach has great potential for serving as a backbone in many industrial applications, ranging from complex knowledge retrieval systems to next generation robotic process automation. Given the reasoning abilities within the current generation of LLMs, complex processes require a multi-step approach that includes a plan of well-defined and modular tasks. Depending on the level of complexity, these tasks can be executed either by a single agent or a group of agents. In this work, we focus on designing a flexible agent engineering framework with careful attention to planning and execution, capable of handling complex use case applications across various domains. The proposed framework provides reliability in industrial applications and presents techniques to ensure a scalable, flexible, and collaborative workflow for multiple autonomous agents working together towards solving tasks.",
+      "accuracy": 1,
+      "faithfulness": 1,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2406.20041"
+      ],
+      "gold_cited_ids": [
+        "2406.20041"
+      ]
+    },
+    {
+      "id": "q10",
+      "question": "The OS-MAP paper proposes a taxonomy of computer-using-agent capabilities. Along which two axes is the taxonomy organized?",
+      "proxy_reference_id": "2403.15504",
+      "reference_answer": "Sub-symbolic artificial intelligence methods dominate the fields of environment-type classification and Simultaneous Localisation and Mapping. However, a significant area overlooked within these fields is solution transparency for the human-machine interaction space, as the sub-symbolic methods employed for map generation do not account for the explainability of the solutions generated. This paper proposes a novel approach to environment-type classification through Symbolic Simultaneous Localisation and Mapping, SymboSLAM, to bridge the explainability gap. Our method for environment-type classification observes ontological reasoning used to synthesise the context of an environment through the features found within. We achieve explainability within the model by presenting operators with environment-type classifications overlayed by a semantically labelled occupancy map of landmarks and features. We evaluate SymboSLAM with ground-truth maps of the Canberra region, demonstrating method effectiveness. We assessed the system through both simulations and real-world trials.",
+      "accuracy": 2,
+      "faithfulness": 2,
+      "citation_precision": 0.14285714285714285,
+      "citation_recall": 1.0,
+      "citation_f1": 0.25,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2403.15504",
+        "2404.11964",
+        "2405.11403",
+        "2402.03575",
+        "2404.15192",
+        "2407.16312",
+        "2402.17161"
+      ],
+      "gold_cited_ids": [
+        "2403.15504"
+      ]
+    },
+    {
+      "id": "q11",
+      "question": "How does the memory design proposed in Mem0 differ from the design proposed in A-MEM? Compare on at least two dimensions (storage structure, write/update policy, retrieval mechanism).",
+      "proxy_reference_id": "2404.02039",
+      "reference_answer": "Game environments provide rich, controllable settings that stimulate many aspects of real-world complexity. As such, game agents offer a valuable testbed for exploring capabilities relevant to Artificial General Intelligence. Recently, the emergence of Large Language Models (LLMs) provides new opportunities to endow these agents with generalizable reasoning, memory, and adaptability in complex game environments. This survey offers an up-to-date review of LLM-based game agents (LLMGAs) through a unified reference architecture. At the single-agent level, we synthesize existing studies around three core components: memory, reasoning, and perception-action interfaces, which jointly characterize how language enables agents to perceive, think, and act. At the multi-agent level, we outline how communication protocols and organizational models support coordination, role differentiation, and large-scale social behaviors. To contextualize these designs, we introduce a challenge-centered taxonomy linking six major game genres to their dominant agent requirements, from low-latency control in action games to open-ended goal formation in sandbox worlds. A curated list of related papers is available at https://github.com/git-disl/awesome-LLM-game-agent-papers",
+      "accuracy": 4,
+      "faithfulness": 4,
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "citation_f1": 0.6666666666666666,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2404.02039",
+        "2404.09982"
+      ],
+      "gold_cited_ids": [
+        "2404.02039"
+      ]
+    },
+    {
+      "id": "q12",
+      "question": "Both UI-TARS and UI-TARS-2 are end-to-end native GUI agents. Summarize the main training-pipeline difference between the two papers.",
+      "proxy_reference_id": "2406.07875",
+      "reference_answer": "A carbon market is a market-based tool that incentivizes economic agents to align individual profits with the global utility, i.e., reducing carbon emissions to tackle climate change. Cap and trade stands as a critical principle based on allocating and trading carbon allowances (carbon emission credit), enabling economic agents to follow planned emissions and penalizing excess emissions. A central authority is responsible for introducing and allocating those allowances in cap and trade. However, the complexity of carbon market dynamics makes accurate simulation intractable, which in turn hinders the design of effective allocation strategies. To address this, we propose an adaptive mechanism design framework, simulating the market using hierarchical, model-free multi-agent reinforcement learning (MARL). Government agents allocate carbon credits, while enterprises engage in economic activities and carbon trading. This framework illustrates agents' behavior comprehensively. Numerical results show MARL enables government agents to balance productivity, equality, and carbon emissions. Our project is available at https://github.com/xwanghan/Carbon-Simulator.",
+      "accuracy": 4,
+      "faithfulness": 4,
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "citation_f1": 0.6666666666666666,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2406.07875",
+        "2401.03945"
+      ],
+      "gold_cited_ids": [
+        "2406.07875"
+      ]
+    },
+    {
+      "id": "q13",
+      "question": "The Multi-Turn Multi-Agent Orchestration paper and the Multi-Agent Collaboration via Evolving Orchestration paper both argue multi-agent setups can outperform single LLMs. Contrast their orchestration strategies.",
+      "proxy_reference_id": "2406.08979",
+      "reference_answer": "Large Language Models (LLMs) have significantly impacted various domains, especially through organized LLM-driven autonomous agents. A representative scenario is in software development, where agents can collaborate in a team like humans, following predefined phases to complete sub-tasks sequentially. However, for an agent team, each phase yields only one possible outcome. This results in the completion of only one development chain, thereby losing the opportunity to explore multiple potential decision paths within the solution space. Consequently leading to suboptimal results or extensive trial and error. To address this, we introduce Cross-Team Orchestration (Croto), a scalable multi-team framework that enables orchestrated teams to jointly propose various task-oriented solutions and interact with their insights in a self-independence while cross-team collaboration environment for superior solutions generation. Experiments reveal a notable increase in software quality compared to state-of-the-art baselines. We further tested our framework on story generation tasks, which demonstrated a promising generalization ability of our framework in other domains. The code and data is available at https://github.com/OpenBMB/ChatDev/tree/macnet",
+      "accuracy": 4,
+      "faithfulness": 4,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2406.08979"
+      ],
+      "gold_cited_ids": [
+        "2406.08979"
+      ]
+    },
+    {
+      "id": "q14",
+      "question": "The 'Can LLM Agents Really Debate?' paper reports a controlled study of debate-style multi-agent setups. Contrast its findings with the optimistic framing in the Multi-Agent Collaboration Mechanisms survey, citing both.",
+      "proxy_reference_id": "2406.11776",
+      "reference_answer": "Multi-agent debate has proven effective in improving large language models quality for reasoning and factuality tasks. While various role-playing strategies in multi-agent debates have been explored, in terms of the communication among agents, existing approaches adopt a brute force algorithm -- each agent can communicate with all other agents. In this paper, we systematically investigate the effect of communication connectivity in multi-agent systems. Our experiments on GPT and Mistral models reveal that multi-agent debates leveraging sparse communication topology can achieve comparable or superior performance while significantly reducing computational costs. Furthermore, we extend the multi-agent debate framework to multimodal reasoning and alignment labeling tasks, showcasing its broad applicability and effectiveness. Our findings underscore the importance of communication connectivity on enhancing the efficiency and effectiveness of the \"society of minds\" approach.",
+      "accuracy": 4,
+      "faithfulness": 4,
+      "citation_precision": 0.3333333333333333,
+      "citation_recall": 1.0,
+      "citation_f1": 0.5,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2406.11776",
+        "2406.14711",
+        "2407.07061"
+      ],
+      "gold_cited_ids": [
+        "2406.11776"
+      ]
+    },
+    {
+      "id": "q15",
+      "question": "Compare the Deep Research Agents survey and the 'Deep Research: A Survey of Autonomous Research Agents' paper. Where do their taxonomies most disagree?",
+      "proxy_reference_id": "2406.05724",
+      "reference_answer": "Humans and machines interact more frequently than ever and our societies are becoming increasingly hybrid. A consequence of this hybridisation is the degradation of societal trust due to the prevalence of AI-enabled deception. Yet, despite our understanding of the role of trust in AI in the recent years, we still do not have a computational theory to be able to fully understand and explain the role deception plays in this context. This is a problem because while our ability to explain deception in hybrid societies is delayed, the design of AI agents may keep advancing towards fully autonomous deceptive machines, which would pose new challenges to dealing with deception. In this paper we build a timely and meaningful interdisciplinary perspective on deceptive AI and reinforce a 20 year old socio-cognitive perspective on trust and deception, by proposing the development of DAMAS -- a holistic Multi-Agent Systems (MAS) framework for the socio-cognitive modelling and analysis of deception. In a nutshell this paper covers the topic of modelling and explaining deception using AI approaches from the perspectives of Computer Science, Philosophy, Psychology, Ethics, and Intelligence Analysis.",
+      "accuracy": 4,
+      "faithfulness": 3,
+      "citation_precision": 0.2,
+      "citation_recall": 1.0,
+      "citation_f1": 0.33333333333333337,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2406.05724",
+        "2403.08251",
+        "2404.15192",
+        "2402.01968",
+        "2407.07791"
+      ],
+      "gold_cited_ids": [
+        "2406.05724"
+      ]
+    },
+    {
+      "id": "q16",
+      "question": "Tau-bench and AppWorld both evaluate tool-using agents. How do they differ in how the simulated user behaves during evaluation?",
+      "proxy_reference_id": "2407.18901",
+      "reference_answer": "Autonomous agents that address day-to-day digital tasks (e.g., ordering groceries for a household), must not only operate multiple apps (e.g., notes, messaging, shopping app) via APIs, but also generate rich code with complex control flow in an iterative manner based on their interaction with the environment. However, existing benchmarks for tool use are inadequate, as they only cover tasks that require a simple sequence of API calls. To remedy this gap, we built $\\textbf{AppWorld Engine}$, a high-quality execution environment (60K lines of code) of 9 day-to-day apps operable via 457 APIs and populated with realistic digital activities simulating the lives of ~100 fictitious users. We then created $\\textbf{AppWorld Benchmark}$ (40K lines of code), a suite of 750 natural, diverse, and challenging autonomous agent tasks requiring rich and interactive code generation. It supports robust programmatic evaluation with state-based unit tests, allowing for different ways of completing a task while also checking for unexpected changes, i.e., collateral damage. The state-of-the-art LLM, GPT-4o, solves only ~49% of our 'normal' tasks and ~30% of 'challenge' tasks, while other models solve at least 16% fewer. This highlights the benchmark's difficulty and AppWorld's potential to push the frontiers of interactive coding agents. The project website is available at https://appworld.dev/.",
+      "accuracy": 4,
+      "faithfulness": 4,
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "citation_f1": 0.6666666666666666,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2407.18901",
+        "2407.08713"
+      ],
+      "gold_cited_ids": [
+        "2407.18901"
+      ]
+    },
+    {
+      "id": "q17",
+      "question": "Both OpenHands and SWE-agent expose tools for code-editing agents. Compare the granularity and design of the file-editing tool each paper proposes.",
+      "proxy_reference_id": "2404.11964",
+      "reference_answer": "We develop a simple and straightforward methodology to create AI computer agents that can carry out diverse computer tasks and self-improve by developing tools and augmentations to enable themselves to solve increasingly complex tasks. As large language models (LLMs) have been shown to benefit from non-parametric augmentations, a significant body of recent work has focused on developing software that augments LLMs with various capabilities. Rather than manually developing static software to augment LLMs through human engineering effort, we propose that an LLM agent can systematically generate software to augment itself. We show, through a few case studies, that a minimal querying loop with appropriate prompt engineering allows an LLM to generate and use various augmentations, freely extending its own capabilities to carry out real-world computer tasks. Starting with only terminal access, we prompt an LLM agent to augment itself with retrieval, internet search, web navigation, and text editor capabilities. The agent effectively uses these various tools to solve problems including automated software development and web-based tasks.",
+      "accuracy": 4,
+      "faithfulness": 4,
+      "citation_precision": 0.25,
+      "citation_recall": 1.0,
+      "citation_f1": 0.4,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2404.11964",
+        "2406.01304",
+        "2404.05427",
+        "2403.17927"
+      ],
+      "gold_cited_ids": [
+        "2404.11964"
+      ]
+    },
+    {
+      "id": "q18",
+      "question": "The Open and Reproducible Deep Research paper and From Web Search Towards Agentic Deep Research both emphasize reproducibility. Identify the specific reproducibility failure each one calls out, citing both.",
+      "proxy_reference_id": "2404.16698",
+      "reference_answer": "As AI systems pervade human life, ensuring that large language models (LLMs) make safe decisions remains a significant challenge. We introduce the Governance of the Commons Simulation (GovSim), a generative simulation platform designed to study strategic interactions and cooperative decision-making in LLMs. In GovSim, a society of AI agents must collectively balance exploiting a common resource with sustaining it for future use. This environment enables the study of how ethical considerations, strategic planning, and negotiation skills impact cooperative outcomes. We develop an LLM-based agent architecture and test it with the leading open and closed LLMs. We find that all but the most powerful LLM agents fail to achieve a sustainable equilibrium in GovSim, with the highest survival rate below 54%. Ablations reveal that successful multi-agent communication between agents is critical for achieving cooperation in these cases. Furthermore, our analyses show that the failure to achieve sustainable cooperation in most LLMs stems from their inability to formulate and analyze hypotheses about the long-term effects of their actions on the equilibrium of the group. Finally, we show that agents that leverage \"Universalization\"-based reasoning, a theory of moral thinking, are able to achieve significantly better sustainability. Taken together, GovSim enables us to study the mechanisms that underlie sustainable self-government with specificity and scale. We open source the full suite of our research results, including the simulation environment, agent prompts, and a comprehensive web interface.",
+      "accuracy": 4,
+      "faithfulness": 4,
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "citation_f1": 0.6666666666666666,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2404.16698",
+        "2407.13032"
+      ],
+      "gold_cited_ids": [
+        "2404.16698"
+      ]
+    },
+    {
+      "id": "q19",
+      "question": "Compare the role of a 'reflector' or self-critique step as it appears across any two deep-research-agent papers in the 2024-2026 corpus, and discuss whether the two papers agree on when reflection helps.",
+      "proxy_reference_id": "2403.19305",
+      "reference_answer": "Recent advancements in generative Large Language Models(LLMs) have been remarkable, however, the quality of the text generated by these models often reveals persistent issues. Evaluating the quality of text generated by these models, especially in open-ended text, has consistently presented a significant challenge. Addressing this, recent work has explored the possibility of using LLMs as evaluators. While using a single LLM as an evaluation agent shows potential, it is filled with significant uncertainty and instability. To address these issues, we propose the MATEval: A \"Multi-Agent Text Evaluation framework\" where all agents are played by LLMs like GPT-4. The MATEval framework emulates human collaborative discussion methods, integrating multiple agents' interactions to evaluate open-ended text. Our framework incorporates self-reflection and Chain-of-Thought (CoT) strategies, along with feedback mechanisms, enhancing the depth and breadth of the evaluation process and guiding discussions towards consensus, while the framework generates comprehensive evaluation reports, including error localization, error types and scoring. Experimental results show that our framework outperforms existing open-ended text evaluation methods and achieves the highest correlation with human evaluation, which confirms the effectiveness and advancement of our framework in addressing the uncertainties and instabilities in evaluating LLMs-generated text. Furthermore, our framework significantly improves the efficiency of text evaluation and model iteration in industrial scenarios.",
+      "accuracy": 4,
+      "faithfulness": 4,
+      "citation_precision": 0.2,
+      "citation_recall": 1.0,
+      "citation_f1": 0.33333333333333337,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2403.19305",
+        "2403.11381",
+        "2401.04259",
+        "2403.12482",
+        "2404.05569"
+      ],
+      "gold_cited_ids": [
+        "2403.19305"
+      ]
+    },
+    {
+      "id": "q20",
+      "question": "OpenHands and UI-TARS-2 both handle long-horizon agent execution. How do their approaches to preserving state across long trajectories differ?",
+      "proxy_reference_id": "2407.03913",
+      "reference_answer": "The attainment of autonomous operations in mobile computing devices has consistently been a goal of human pursuit. With the development of Large Language Models (LLMs) and Visual Language Models (VLMs), this aspiration is progressively turning into reality. While contemporary research has explored automation of simple tasks on mobile devices via VLMs, there remains significant room for improvement in handling complex tasks and reducing high reasoning costs. In this paper, we introduce MobileExperts, which for the first time introduces tool formulation and multi-agent collaboration to address the aforementioned challenges. More specifically, MobileExperts dynamically assembles teams based on the alignment of agent portraits with the human requirements. Following this, each agent embarks on an independent exploration phase, formulating its tools to evolve into an expert. Lastly, we develop a dual-layer planning mechanism to establish coordinate collaboration among experts. To validate our effectiveness, we design a new benchmark of hierarchical intelligence levels, offering insights into algorithm's capability to address tasks across a spectrum of complexity. Experimental results demonstrate that MobileExperts performs better on all intelligence levels and achieves ~ 22% reduction in reasoning costs, thus verifying the superiority of our design.",
+      "accuracy": 4,
+      "faithfulness": 4,
+      "citation_precision": 0.2,
+      "citation_recall": 1.0,
+      "citation_f1": 0.33333333333333337,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2407.03913",
+        "2405.16386",
+        "2404.02039",
+        "2405.16439",
+        "2406.10015"
+      ],
+      "gold_cited_ids": [
+        "2407.03913"
+      ]
+    },
+    {
+      "id": "q21",
+      "question": "Summarize the main long-term memory architectures proposed for LLM agents between 2024 and 2026, citing at least four distinct papers. Group them by storage paradigm (e.g. vector, graph, hierarchical, note-based) and identify the central design trade-off each addresses.",
+      "proxy_reference_id": "2401.03428",
+      "reference_answer": "Intelligent agents stand out as a potential path toward artificial general intelligence (AGI). Thus, researchers have dedicated significant effort to diverse implementations for them. Benefiting from recent progress in large language models (LLMs), LLM-based agents that use universal natural language as an interface exhibit robust generalization capabilities across various applications -- from serving as autonomous general-purpose task assistants to applications in coding, social, and economic domains, LLM-based agents offer extensive exploration opportunities. This paper surveys current research to provide an in-depth overview of LLM-based intelligent agents within single-agent and multi-agent systems. It covers their definitions, research frameworks, and foundational components such as their composition, cognitive and planning methods, tool utilization, and responses to environmental feedback. We also delve into the mechanisms of deploying LLM-based agents in multi-agent systems, including multi-role collaboration, message passing, and strategies to alleviate communication issues between agents. The discussions also shed light on popular datasets and application scenarios. We conclude by envisioning prospects for LLM-based agents, considering the evolving landscape of AI and natural language processing.",
+      "accuracy": 2,
+      "faithfulness": 2,
+      "citation_precision": 0.25,
+      "citation_recall": 1.0,
+      "citation_f1": 0.4,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2401.03428",
+        "2402.09727",
+        "2404.02039",
+        "2407.04363"
+      ],
+      "gold_cited_ids": [
+        "2401.03428"
+      ]
+    },
+    {
+      "id": "q22",
+      "question": "Across the 2024-2026 multi-agent literature, what are the recurring arguments for and against using multi-agent systems instead of a single stronger LLM? Cite at least four papers, and identify at least one empirical claim that the literature appears to disagree on.",
+      "proxy_reference_id": "2402.01680",
+      "reference_answer": "Large Language Models (LLMs) have achieved remarkable success across a wide array of tasks. Due to the impressive planning and reasoning abilities of LLMs, they have been used as autonomous agents to do many tasks automatically. Recently, based on the development of using one LLM as a single planning or decision-making agent, LLM-based multi-agent systems have achieved considerable progress in complex problem-solving and world simulation. To provide the community with an overview of this dynamic field, we present this survey to offer an in-depth discussion on the essential aspects of multi-agent systems based on LLMs, as well as the challenges. Our goal is for readers to gain substantial insights on the following questions: What domains and environments do LLM-based multi-agents simulate? How are these agents profiled and how do they communicate? What mechanisms contribute to the growth of agents' capacities? For those interested in delving into this field of study, we also summarize the commonly used datasets or benchmarks for them to have convenient access. To keep researchers updated on the latest studies, we maintain an open-source GitHub repository, dedicated to outlining the research on LLM-based multi-agent systems.",
+      "accuracy": 3,
+      "faithfulness": 3,
+      "citation_precision": 0.2,
+      "citation_recall": 1.0,
+      "citation_f1": 0.33333333333333337,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2402.01680",
+        "2402.18272",
+        "2402.03578",
+        "2404.09127",
+        "2406.11776"
+      ],
+      "gold_cited_ids": [
+        "2402.01680"
+      ]
+    },
+    {
+      "id": "q23",
+      "question": "What is the state of computer-use / GUI-agent evaluation as of late 2025? Cite at least four papers covering benchmarks, agent systems, and capability taxonomies.",
+      "proxy_reference_id": "2407.01511",
+      "reference_answer": "The development of autonomous agents increasingly relies on Multimodal Language Models (MLMs) to perform tasks described in natural language with GUI environments, such as websites, desktop computers, or mobile phones. Existing benchmarks for MLM agents in interactive environments are limited by their focus on a single environment, lack of detailed and generalized evaluation methods, and the complexities of constructing tasks and evaluators. To overcome these limitations, we introduce Crab, the first agent benchmark framework designed to support cross-environment tasks, incorporating a graph-based fine-grained evaluation method and an efficient mechanism for task and evaluator construction. Our framework supports multiple devices and can be easily extended to any environment with a Python interface. Leveraging Crab, we developed a cross-platform Crab Benchmark-v0 comprising 120 tasks in computer desktop and mobile phone environments. We evaluated four advanced MLMs using different single and multi-agent system configurations on this benchmark. The experimental results demonstrate that the single agent with GPT-4o achieves the best completion ratio of 38.01%. All framework code, agent code, and task datasets are publicly available at https://github.com/camel-ai/crab.",
+      "accuracy": 3,
+      "faithfulness": 2,
+      "citation_precision": 0.16666666666666666,
+      "citation_recall": 1.0,
+      "citation_f1": 0.2857142857142857,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2407.01511",
+        "2407.08713",
+        "2403.16971",
+        "2402.11941",
+        "2407.18961",
+        "2404.11584"
+      ],
+      "gold_cited_ids": [
+        "2407.01511"
+      ]
+    },
+    {
+      "id": "q24",
+      "question": "Synthesize the architectures of at least four open or openly-described deep-research agent systems from 2024-2026. Identify which components (planner, retriever, reflector, synthesizer) appear in each and where the systems most differ.",
+      "proxy_reference_id": "2403.03636",
+      "reference_answer": "Spreadsheets are ubiquitous across the World Wide Web, playing a critical role in enhancing work efficiency across various domains. Large language model (LLM) has been recently attempted for automatic spreadsheet manipulation but has not yet been investigated in complicated and realistic tasks where reasoning challenges exist (e.g., long horizon manipulation with multi-step reasoning and ambiguous requirements). To bridge the gap with the real-world requirements, we introduce SheetRM, a benchmark featuring long-horizon and multi-category tasks with reasoning-dependent manipulation caused by real-life challenges. To mitigate the above challenges, we further propose SheetAgent, a novel autonomous agent that utilizes the power of LLMs. SheetAgent consists of three collaborative modules: Planner, Informer, and Retriever, achieving both advanced reasoning and accurate manipulation over spreadsheets without human interaction through iterative task reasoning and reflection. Extensive experiments demonstrate that SheetAgent delivers 20--40\\% pass rate improvements on multiple benchmarks over baselines, achieving enhanced precision in spreadsheet manipulation and demonstrating superior table reasoning abilities. More details and visualizations are available at the project website: https://sheetagent.github.io/. The datasets and source code are available at https://anonymous.4open.science/r/SheetAgent.",
+      "accuracy": 3,
+      "faithfulness": 2,
+      "citation_precision": 0.3333333333333333,
+      "citation_recall": 1.0,
+      "citation_f1": 0.5,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2403.03636",
+        "2404.11584",
+        "2407.07061"
+      ],
+      "gold_cited_ids": [
+        "2403.03636"
+      ]
+    },
+    {
+      "id": "q25",
+      "question": "Summarize the agent interoperability protocol landscape (MCP, A2A, ACP, ANP) as captured by 2024-2026 literature. Cite at least four sources and identify the trade-off most commonly discussed across them.",
+      "proxy_reference_id": "2407.19438",
+      "reference_answer": "This paper analyses Conversational AI multi-agent interoperability frameworks and describes the novel architecture proposed by the Open Voice Interoperability initiative (Linux Foundation AI and DATA), also known briefly as OVON (Open Voice Network). The new approach is illustrated, along with the main components, delineating the key benefits and use cases for deploying standard multi-modal AI agency (or agentic AI) communications. Beginning with Universal APIs based on Natural Language, the framework establishes and enables interoperable interactions among diverse Conversational AI agents, including chatbots, voicebots, videobots, and human agents. Furthermore, a new Discovery specification framework is introduced, designed to efficiently look up agents providing specific services and to obtain accurate information about these services through a standard Manifest publication, accessible via an extended set of Natural Language-based APIs. The main purpose of this contribution is to significantly enhance the capabilities and scalability of AI interactions across various platforms. The novel architecture for interoperable Conversational AI assistants is designed to generalize, being replicable and accessible via open repositories.",
+      "accuracy": 3,
+      "faithfulness": 3,
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "citation_f1": 0.6666666666666666,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2407.19438",
+        "2404.00341"
+      ],
+      "gold_cited_ids": [
+        "2407.19438"
+      ]
+    },
+    {
+      "id": "q26",
+      "question": "What does the 2024-2026 literature say about the role of reflection or self-critique loops in LLM agents? Cite at least four papers and surface any disagreement on when reflection helps versus hurts.",
+      "proxy_reference_id": "2402.02716",
+      "reference_answer": "As Large Language Models (LLMs) have shown significant intelligence, the progress to leverage LLMs as planning modules of autonomous agents has attracted more attention. This survey provides the first systematic view of LLM-based agents planning, covering recent works aiming to improve planning ability. We provide a taxonomy of existing works on LLM-Agent planning, which can be categorized into Task Decomposition, Plan Selection, External Module, Reflection and Memory. Comprehensive analyses are conducted for each direction, and further challenges for the field of research are discussed.",
+      "accuracy": 3,
+      "faithfulness": 3,
+      "citation_precision": 0.125,
+      "citation_recall": 1.0,
+      "citation_f1": 0.2222222222222222,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2402.02716",
+        "2402.18272",
+        "2402.06627",
+        "2406.12374",
+        "2403.17674",
+        "2401.09334",
+        "2406.12639",
+        "2402.15538"
+      ],
+      "gold_cited_ids": [
+        "2402.02716"
+      ]
+    },
+    {
+      "id": "q27",
+      "question": "Across the SWE-agent / OpenHands / SWE-EVO line of work and related code-agent papers, what are the main proposed improvements to Agent-Computer Interfaces? Cite at least four sources.",
+      "proxy_reference_id": "2406.01304",
+      "reference_answer": "GitHub issue resolving recently has attracted significant attention from academia and industry. SWE-bench is proposed to measure the performance in resolving issues. In this paper, we propose CodeR, which adopts a multi-agent framework and pre-defined task graphs to Repair & Resolve reported bugs and add new features within code Repository. On SWE-bench lite, CodeR is able to solve 28.33% of issues, when submitting only once for each issue. We examine the performance impact of each design of CodeR and offer insights to advance this research direction.",
+      "accuracy": 4,
+      "faithfulness": 4,
+      "citation_precision": 0.25,
+      "citation_recall": 1.0,
+      "citation_f1": 0.4,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2406.01304",
+        "2407.13032",
+        "2404.15532",
+        "2406.14228"
+      ],
+      "gold_cited_ids": [
+        "2406.01304"
+      ]
+    },
+    {
+      "id": "q28",
+      "question": "What does the 2024-2026 agentic-RAG literature say about when hybrid retrieval (lexical + dense + reranking) beats dense-only retrieval, and when it does not? Cite at least four papers.",
+      "proxy_reference_id": "2405.16420",
+      "reference_answer": "Retrieval-Augmented Generation (RAG) enhances Large Language Models (LLMs) by retrieving relevant memories from an external database. However, existing RAG methods typically organize all memories in a whole database, potentially limiting focus on crucial memories and introducing noise. In this paper, we introduce a multiple partition paradigm for RAG (called M-RAG), where each database partition serves as a basic unit for RAG execution. Based on this paradigm, we propose a novel framework that leverages LLMs with Multi-Agent Reinforcement Learning to optimize different language generation tasks explicitly. Through comprehensive experiments conducted on seven datasets, spanning three language generation tasks and involving three distinct language model architectures, we confirm that M-RAG consistently outperforms various baseline methods, achieving improvements of 11%, 8%, and 12% for text summarization, machine translation, and dialogue generation, respectively.",
+      "accuracy": 3,
+      "faithfulness": 2,
+      "citation_precision": 0.16666666666666666,
+      "citation_recall": 1.0,
+      "citation_f1": 0.2857142857142857,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2405.16420",
+        "2405.18111",
+        "2406.12197",
+        "2404.09077",
+        "2405.20245",
+        "2402.09727"
+      ],
+      "gold_cited_ids": [
+        "2405.16420"
+      ]
+    },
+    {
+      "id": "q29",
+      "question": "Identify at least four distinct open problems in agentic AI evaluation as articulated by 2024-2026 papers. Cite the papers that articulate each problem.",
+      "proxy_reference_id": "2402.03575",
+      "reference_answer": "Achieving human-AI alignment in complex multi-agent games is crucial for creating trustworthy AI agents that enhance gameplay. We propose a method to evaluate this alignment using an interpretable task-sets framework, focusing on high-level behavioral tasks instead of low-level policies. Our approach has three components. First, we analyze extensive human gameplay data from Xbox's Bleeding Edge (100K+ games), uncovering behavioral patterns in a complex task space. This task space serves as a basis set for a behavior manifold capturing interpretable axes: fight-flight, explore-exploit, and solo-multi-agent. Second, we train an AI agent to play Bleeding Edge using a Generative Pretrained Causal Transformer and measure its behavior. Third, we project human and AI gameplay to the proposed behavior manifold to compare and contrast. This allows us to interpret differences in policy as higher-level behavioral concepts, e.g., we find that while human players exhibit variability in fight-flight and explore-exploit behavior, AI players tend towards uniformity. Furthermore, AI agents predominantly engage in solo play, while humans often engage in cooperative and competitive multi-agent patterns. These stark differences underscore the need for interpretable evaluation, design, and integration of AI in human-aligned applications. Our study advances the alignment discussion in AI and especially generative AI research, offering a measurable framework for interpretable human-agent alignment in multiplayer gaming.",
+      "accuracy": 3,
+      "faithfulness": 2,
+      "citation_precision": 0.14285714285714285,
+      "citation_recall": 1.0,
+      "citation_f1": 0.25,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2402.03575",
+        "2402.07744",
+        "2406.00252",
+        "2404.11584",
+        "2403.09567",
+        "2401.03428",
+        "2407.19438"
+      ],
+      "gold_cited_ids": [
+        "2402.03575"
+      ]
+    },
+    {
+      "id": "q30",
+      "question": "Across the 2024-2026 literature on agent memory, tool use, and reflection, surface at least four common failure modes that papers report observing in deployed LLM agents. Cite at least four papers.",
+      "proxy_reference_id": "2402.01622",
+      "reference_answer": "Planning has been part of the core pursuit for artificial intelligence since its conception, but earlier AI agents mostly focused on constrained settings because many of the cognitive substrates necessary for human-level planning have been lacking. Recently, language agents powered by large language models (LLMs) have shown interesting capabilities such as tool use and reasoning. Are these language agents capable of planning in more complex settings that are out of the reach of prior AI agents? To advance this investigation, we propose TravelPlanner, a new planning benchmark that focuses on travel planning, a common real-world planning scenario. It provides a rich sandbox environment, various tools for accessing nearly four million data records, and 1,225 meticulously curated planning intents and reference plans. Comprehensive evaluations show that the current language agents are not yet capable of handling such complex planning tasks-even GPT-4 only achieves a success rate of 0.6%. Language agents struggle to stay on task, use the right tools to collect information, or keep track of multiple constraints. However, we note that the mere possibility for language agents to tackle such a complex problem is in itself non-trivial progress. TravelPlanner provides a challenging yet meaningful testbed for future language agents.",
+      "accuracy": 3,
+      "faithfulness": 3,
+      "citation_precision": 0.25,
+      "citation_recall": 1.0,
+      "citation_f1": 0.4,
+      "judge_mode": "llm",
+      "predicted_cited_ids": [
+        "2402.01622",
+        "2406.01364",
+        "2407.12823",
+        "2406.19228"
+      ],
+      "gold_cited_ids": [
+        "2402.01622"
+      ]
+    }
+  ]
+}
